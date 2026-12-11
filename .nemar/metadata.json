@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Klára Štillová": {},
+    "Pavel Jurák": {},
+    "Jan Chládek": {},
+    "Jan Chrastina": {},
+    "Josef Halámek": {},
+    "Martina Bočková": {},
+    "Silvie Goldemundová": {},
+    "Ivo Říha": {},
+    "Ivan Rektor": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.1579238.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0140778",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001470",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001470",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Role of Anterior Nuclei of the Thalamus: a Subcortical Gate in Memory Processing. An Intracerebral Recording Study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "611 MB (49 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracerebral recordings from six patients investigating the role of the anterior nuclei of the thalamus as a subcortical gate in memory processing. Patients 1-3 had bilateral deep brain stimulation leads in the anterior thalamic nuclei, and patients 4-6 had depth (SEEG) electrodes. Continuous iEEG was recorded during visual and verbal memory tasks, each with an encoding and a recognition block. This is a BIDS conversion of the figshare release.",
+  "methods_description": "Continuous iEEG was recorded from DBS leads in the anterior thalamic nuclei (patients 1-3) or from SEEG depth contacts (patients 4-6) during visual and verbal (auditory words) memory tasks, with separate encoding and recognition blocks. Sampling rates were 1000 or 5000 Hz for patients 1-3 and 1024 Hz for patients 4-6. A stimulus trigger channel was recorded alongside the data. Recordings were converted from EEGLAB-style MAT files to BrainVision float32 format with the values unchanged.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "Anterior Thalamic Nuclei",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020643"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "adbed2487180ba6a4beda84145d9ee6a105363258b84ed0baf24764ad7539c78"
+}
