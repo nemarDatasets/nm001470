@@ -1,0 +1,15 @@
+{
+  "TaskName": "visualenc",
+  "TaskDescription": "Visual memory task, encoding phase (pictures). Stillova et al. 2015.",
+  "SamplingFrequency": 1024.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "depth electrodes (posterior medial cortex / hippocampus, see the paper)",
+  "SEEGChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "RecordingType": "continuous",
+  "RecordingDuration": 232.3125
+}

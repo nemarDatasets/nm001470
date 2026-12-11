@@ -1,0 +1,16 @@
+{
+  "release_patient": {
+    "Description": "patient prefix of the release file names"
+  },
+  "implant": {
+    "Description": "electrode type, from the channel labels and the paper"
+  },
+  "recording_s": {
+    "Description": "summed duration of this patient's released recordings",
+    "Units": "s"
+  },
+  "sampling_frequency_hz": {
+    "Description": "EEG.srate of the release files",
+    "Units": "Hz"
+  }
+}

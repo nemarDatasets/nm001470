@@ -1,0 +1,7 @@
+participant_id	release_patient	implant	recording_s	sampling_frequency_hz
+sub-01	Pat.1	ANT DBS leads	1422.25	1000
+sub-02	Pat.2	ANT DBS leads	1210.848	5000
+sub-03	Pat.3	ANT DBS leads	1348.065	5000
+sub-04	Pat.4	SEEG depth electrodes	1217.688	1024
+sub-05	Pat.5	SEEG depth electrodes	1162.5	1024
+sub-06	Pat.6	SEEG depth electrodes	1400.188	1024

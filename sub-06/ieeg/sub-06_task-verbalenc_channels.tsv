@@ -1,0 +1,10 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+B2	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	B	good	n/a	depth (SEEG) contact (release label 'B2'; prime = left hemisphere in the Talairach naming convention)
+B3	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	B	good	n/a	depth (SEEG) contact (release label 'B3'; prime = left hemisphere in the Talairach naming convention)
+C2	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	C	good	n/a	depth (SEEG) contact (release label 'C2'; prime = left hemisphere in the Talairach naming convention)
+C3	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	C	good	n/a	depth (SEEG) contact (release label 'C3'; prime = left hemisphere in the Talairach naming convention)
+B'2	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	B'	good	n/a	depth (SEEG) contact (release label 'B´2'; prime = left hemisphere in the Talairach naming convention)
+B'3	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	B'	good	n/a	depth (SEEG) contact (release label 'B´3'; prime = left hemisphere in the Talairach naming convention)
+C'2	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	C'	good	n/a	depth (SEEG) contact (release label 'C´2'; prime = left hemisphere in the Talairach naming convention)
+C'3	SEEG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	C'	good	n/a	depth (SEEG) contact (release label 'C´3'; prime = left hemisphere in the Talairach naming convention)
+Foto	TRIG	n/a	n/a	n/a	1024.0	n/a (not stated in the release)	n/a	good	n/a	stimulus trigger channel as released ('Foto'); baseline value 1.0; events.tsv lists every run of non-baseline samples

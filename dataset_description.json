@@ -1,0 +1,39 @@
+{
+  "Name": "The Role of Anterior Nuclei of the Thalamus: a Subcortical Gate in Memory Processing. An Intracerebral Recording Study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Klára Štillová",
+    "Pavel Jurák",
+    "Jan Chládek",
+    "Jan Chrastina",
+    "Josef Halámek",
+    "Martina Bočková",
+    "Silvie Goldemundová",
+    "Ivo Říha",
+    "Ivan Rektor"
+  ],
+  "HowToAcknowledge": "Cite the figshare record doi:10.6084/m9.figshare.1579238.v1 (Štillová K, 2015) and Štillová K et al., 'The Role of Anterior Nuclei of the Thalamus: A Subcortical Gate in Memory Processing: An Intracerebral Recording Study', PLoS One 2015, doi:10.1371/journal.pone.0140778.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.1579238.v1",
+    "https://doi.org/10.1371/journal.pone.0140778"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/1579238",
+      "DOI": "10.6084/m9.figshare.1579238.v1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "dep1023e_conv.py",
+      "Description": "EEGLAB-style MAT (EEG.data/srate/label) -> BrainVision float32 (values unchanged); trigger runs -> events.tsv; release files in sourcedata/. Code in code/."
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "St. Anne's University Hospital Ethics Committee (Brno, Czech Republic); written informed consent from all participants (doi:10.1371/journal.pone.0140778)."
+  ]
+}

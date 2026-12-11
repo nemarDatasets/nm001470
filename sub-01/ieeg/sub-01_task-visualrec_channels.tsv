@@ -1,0 +1,10 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+L0	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	L	good	n/a	ANT DBS lead contact, left (release label 'L0')
+L1	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	L	good	n/a	ANT DBS lead contact, left (release label 'L1')
+L2	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	L	good	n/a	ANT DBS lead contact, left (release label 'L2')
+L3	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	L	good	n/a	ANT DBS lead contact, left (release label 'L3')
+P0	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	P	good	n/a	ANT DBS lead contact, right (release label 'P0')
+P1	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	P	good	n/a	ANT DBS lead contact, right (release label 'P1')
+P2	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	P	good	n/a	ANT DBS lead contact, right (release label 'P2')
+P3	DBS	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	P	good	n/a	ANT DBS lead contact, right (release label 'P3')
+EVT	TRIG	n/a	n/a	n/a	999.999952502551	n/a (not stated in the release)	n/a	good	n/a	stimulus trigger channel as released ('EVT'); baseline value 0.5; events.tsv lists every run of non-baseline samples
