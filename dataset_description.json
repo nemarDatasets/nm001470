@@ -35,5 +35,6 @@
   "Version": "1.0.0",
   "EthicsApprovals": [
     "St. Anne's University Hospital Ethics Committee (Brno, Czech Republic); written informed consent from all participants (doi:10.1371/journal.pone.0140778)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001470"
 }
